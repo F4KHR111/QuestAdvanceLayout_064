@@ -38,5 +38,6 @@ fun ActivitasPertama(modifier: Modifier){
             fontSize = 35.sp,
             fontWeight = FontWeight.Bold
         )
+
     }
 }
