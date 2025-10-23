@@ -52,7 +52,12 @@ fun ActivitasPertama(modifier: Modifier){
             )
         ) {
             Row() {
-
+                val gambar = painterResource(R.drawable.logoUMY)
+                Image(
+                    painter = gambar,
+                    contentDescription = null,
+                    modifier = Modifier.size(100.dp).padding(5.dp)
+                )
             }
         }
     }
