@@ -52,7 +52,7 @@ fun ActivitasPertama(modifier: Modifier){
             )
         ) {
             Row() {
-                val gambar = painterResource(R.drawable.logoumy)
+                val gambar = painterResource(R.drawable.logo_umy)
                 Image(
                     painter = gambar,
                     contentDescription = null,
@@ -87,6 +87,15 @@ fun ActivitasPertama(modifier: Modifier){
                     .padding(bottom = 50.dp)
             )
         }
+        Card(
+            modifier = Modifier
+                .fillMaxWidth(1f)
+                .padding(horizontal = 12.dp, vertical = 7.dp),
+            colors = CardDefaults.cardColors(
+                containerColor = Color.Blue
+            )
+        ) {
 
+        }
     }
 }
