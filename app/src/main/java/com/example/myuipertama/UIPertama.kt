@@ -76,17 +76,6 @@ fun ActivitasPertama(modifier: Modifier){
                 }
             }
         }
-        Box(
-            modifier = Modifier
-                .fillMaxWidth()
-        ){
-            Text(
-                stringResource(R.string.copy),
-                modifier =  Modifier
-                    .align(Alignment.BottomCenter)
-                    .padding(bottom = 50.dp)
-            )
-        }
         Card(
             modifier = Modifier
                 .fillMaxWidth(1f)
@@ -166,6 +155,17 @@ fun ActivitasPertama(modifier: Modifier){
                     }
                 }
             }
+        }
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+        ){
+            Text(
+                stringResource(R.string.copy),
+                modifier =  Modifier
+                    .align(Alignment.BottomCenter)
+                    .padding(bottom = 50.dp)
+            )
         }
     }
 }
