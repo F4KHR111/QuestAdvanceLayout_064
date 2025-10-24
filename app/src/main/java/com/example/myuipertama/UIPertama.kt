@@ -126,6 +126,15 @@ fun ActivitasPertama(modifier: Modifier){
                 }
             }
         }
+        Card(
+            modifier = Modifier
+                .fillMaxWidth(1f)
+                .padding(horizontal = 12.dp, vertical = 7.dp),
+            colors = CardDefaults.cardColors(
+                containerColor = Color.Red
+            )
+        ) {
 
+        }
     }
 }
