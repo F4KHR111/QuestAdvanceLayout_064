@@ -134,7 +134,38 @@ fun ActivitasPertama(modifier: Modifier){
                 containerColor = Color.Red
             )
         ) {
-
+            Row() {
+                Row() {
+                    val gambar = painterResource(R.drawable.logo_umy)
+                    Image(
+                        painter = gambar,
+                        contentDescription = null,
+                        modifier = modifier.size(100.dp).padding(5.dp)
+                    )
+                    Spacer(modifier = modifier.width(30.dp))
+                    Column() {
+                        Text(
+                            stringResource(R.string.nama3),
+                            fontSize = 30.sp,
+                            fontFamily = FontFamily.Cursive,
+                            color = Color.White,
+                            modifier = Modifier.padding(top=15.dp)
+                        )
+                        Text(
+                            stringResource(R.string.nohp2),
+                            fontSize = 20.sp,
+                            color = Color.White,
+                            modifier = Modifier.padding(top=10.dp)
+                        )
+                        Text(
+                            stringResource(R.string.alamat3),
+                            fontSize = 20.sp,
+                            color = Color.White,
+                            modifier = Modifier.padding(top=5.dp)
+                        )
+                    }
+                }
+            }
         }
     }
 }
